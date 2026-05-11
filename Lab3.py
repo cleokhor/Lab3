@@ -35,8 +35,18 @@ def bubble_sort(arr, sorting_order):
                     arr_result = []
     else:
         arr_result = -1
-
+        
     return arr_result
+
+def check(arr): 
+    if len(arr) >= 10: 
+        return 1
+    elif len(arr) == 0 :
+        return 0 
+    for item in arr:
+       if type(item)  != int:
+        return 2 
+       
 
 def main():
     # Driver code to test above
@@ -51,6 +61,8 @@ def main():
     print("Sorted array in descending order: ")
     result = bubble_sort(arr, SORT_DESCENDING)
     print(result)
+
+    check(arr)
 
 if __name__ == "__main__":
     main()
